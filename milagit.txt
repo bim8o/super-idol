@@ -1,2 +1,6 @@
 milalala
+<<<<<<< HEAD
 milatest1
+=======
+milatest2
+>>>>>>> milabranch
